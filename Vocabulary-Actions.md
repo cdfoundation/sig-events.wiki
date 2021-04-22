@@ -10,7 +10,6 @@ Open:
 - [ ] Erik: Start a GitHub discussion on what to aim for us being able to present at CDCon
 - [ ] Erik: Start a GitHub discussion on how to introduce to what an event-based system would look like and what the benefits are.
 - [ ] Tracy: Request people from Jenkins to join the vocabulary workgroup
-- [ ] Erik: Dig up Jenkins Summer-of-Code Events plugin contacts and see if they are interested in being involved
 - [ ] (Tracy) Continuous Tests as its own bucket
 - [ ] (Alois) Deployments and versions (e.g. blue/green)
 - [ ] (Mauricio) Core / base / orchestration events - [Pull Request?](https://github.com/cdfoundation/sig-events/pull/31)
@@ -20,7 +19,7 @@ Open:
 
 Old/Closed
 
-
+- [x] Erik: Dig up Jenkins Summer-of-Code Events plugin contacts and see if they are interested in being involved
 - [x] (Andrea) Buckets (or phases) of events [Discussion](https://github.com/cdfoundation/sig-events/discussions/44)
 - [x] (Tracy) GitOps specific events - [Discussion](https://github.com/cdfoundation/sig-events/discussions/30)
 - [x] (Mattias) 4keys specific events / mappings - [Discussion](https://github.com/cdfoundation/sig-events/discussions/42)
