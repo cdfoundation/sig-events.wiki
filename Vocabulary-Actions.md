@@ -3,7 +3,6 @@ The following actions are ongoing or planned.
 Open:
 - [ ] Andrea: Create PR for removing bucket names from event types
 - [ ] Tracy: Bring GitOps events up with GitOps working group in CNCF
-- [ ] Mattias: Start a GitHub discussion on Incident events [Discussion #49](https://github.com/cdfoundation/sig-events/discussions/49)
 - [ ] Tracy: Request people from GitLab and GitHub to join the vocabulary workgroup
 - [ ] Alois: On next Vocab WG meeting, resent ideas to merge [Keptn spec](https://github.com/keptn/spec) with CD Events spec
 - [ ] Andrea: Add some thoughts to the Change discussion
@@ -18,6 +17,7 @@ Open:
 
 Old/Closed
 
+- [x] Mattias: Start a GitHub discussion on Incident events [Discussion #49](https://github.com/cdfoundation/sig-events/discussions/49)
 - [x] Erik: Start a GitHub discussion on what to aim for us being able to present at CDCon
 - [x] Erik: Dig up Jenkins Summer-of-Code Events plugin contacts and see if they are interested in being involved
 - [x] (Andrea) Buckets (or phases) of events [Discussion](https://github.com/cdfoundation/sig-events/discussions/44)
