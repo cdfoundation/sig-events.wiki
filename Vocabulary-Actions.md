@@ -1,13 +1,31 @@
 The following actions are ongoing or planned.
 
 Open:
-- [ ] Andrea: Create PR for removing bucket names from event types
+
+https://hackmd.io/2FRGlw9fTMmKN1OQUVvguA#Meeting-7th-September
+- [ ] Mattias: It would be good to draw a picture that represents our protocol stack
+
+----
+https://hackmd.io/2FRGlw9fTMmKN1OQUVvguA#Meeting-27th-July
+- [ ] Andrea: Andrea to add more context about zipkin to https://github.com/cdfoundation/sig-events/pull/86
+- [ ] Erik: Start a discussion on aligning around a format for keys/attributes under data
+
+----
+https://hackmd.io/2FRGlw9fTMmKN1OQUVvguA#Meeting-13th-July
+- [ ] Andrea: Andrea to reach out to Spinnaker folks
+- [ ] Alois: Alois to connect with OTLP experience engineers @ Dynatrace
+
+----
+https://hackmd.io/2FRGlw9fTMmKN1OQUVvguA#Meeting-April-20
 - [ ] Tracy: Bring GitOps events up with GitOps working group in CNCF
 - [ ] Tracy: Request people from GitLab and GitHub to join the vocabulary workgroup
 - [ ] Alois: On next Vocab WG meeting, resent ideas to merge [Keptn spec](https://github.com/keptn/spec) with CD Events spec
 - [ ] Andrea: Add some thoughts to the Change discussion
 - [ ] Erik: Start a GitHub discussion on how to introduce what an event-based system would look like and what the benefits are.
 - [ ] Tracy: Request people from Jenkins to join the vocabulary workgroup
+
+----
+https://hackmd.io/2FRGlw9fTMmKN1OQUVvguA#Meeting-March-23rd
 - [ ] (Tracy) Continuous Tests as its own bucket
 - [ ] (Alois) Deployments and versions (e.g. blue/green)
 - [ ] (Mauricio) Core / base / orchestration events - [Pull Request?](https://github.com/cdfoundation/sig-events/pull/31)
@@ -16,7 +34,9 @@ Open:
 
 
 Old/Closed
-
+- [x] Mattias to create GitHub Issues to track missing docs and code duplication in the SDK
+- [x] Erik: Erik to make the current wiki up-to-date before the next SIG
+- [x] Andrea: Create PR for removing bucket names from event types
 - [x] Mattias: Start a GitHub discussion on Incident events [Discussion #49](https://github.com/cdfoundation/sig-events/discussions/49)
 - [x] Erik: Start a GitHub discussion on what to aim for us being able to present at CDCon
 - [x] Erik: Dig up Jenkins Summer-of-Code Events plugin contacts and see if they are interested in being involved
