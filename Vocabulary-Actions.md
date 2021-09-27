@@ -8,7 +8,6 @@ https://hackmd.io/2FRGlw9fTMmKN1OQUVvguA#Meeting-7th-September
 ----
 https://hackmd.io/2FRGlw9fTMmKN1OQUVvguA#Meeting-27th-July
 - [ ] Andrea: Andrea to add more context about zipkin to https://github.com/cdfoundation/sig-events/pull/86
-- [ ] Erik: Start a discussion on aligning around a format for keys/attributes under data
 
 ----
 https://hackmd.io/2FRGlw9fTMmKN1OQUVvguA#Meeting-13th-July
@@ -34,18 +33,18 @@ https://hackmd.io/2FRGlw9fTMmKN1OQUVvguA#Meeting-March-23rd
 
 
 Old/Closed
-- [x] Mattias to create GitHub Issues to track missing docs and code duplication in the SDK
+- [x] Erik: Start a discussion on aligning around a format for keys/attributes under data [#90](https://github.com/cdfoundation/sig-events/discussions/90)
+- [x] Mattias to create GitHub Issues to track missing docs and code duplication in the SDK [#94](https://github.com/cdfoundation/sig-events/issues/94), [#95](https://github.com/cdfoundation/sig-events/issues/95)
 - [x] Erik: Erik to make the current wiki up-to-date before the next SIG
-- [x] Andrea: Create PR for removing bucket names from event types
+- [x] Andrea: Create PR for removing bucket names from event types (solved by Mauricio)
 - [x] Mattias: Start a GitHub discussion on Incident events [Discussion #49](https://github.com/cdfoundation/sig-events/discussions/49)
-- [x] Erik: Start a GitHub discussion on what to aim for us being able to present at CDCon
+- [x] Erik: Start a GitHub discussion on what to aim for us being able to present at CDCon [#48](https://github.com/cdfoundation/sig-events/discussions/48)
 - [x] Erik: Dig up Jenkins Summer-of-Code Events plugin contacts and see if they are interested in being involved
 - [x] (Andrea) Buckets (or phases) of events [Discussion](https://github.com/cdfoundation/sig-events/discussions/44)
 - [x] (Tracy) GitOps specific events - [Discussion](https://github.com/cdfoundation/sig-events/discussions/30)
 - [x] (Mattias) 4keys specific events / mappings - [Discussion](https://github.com/cdfoundation/sig-events/discussions/42)
 - [x] (Erik) What is a "change", granularity of events (PR, commit) - [Discussion](https://github.com/cdfoundation/sig-events/discussions/34)
 - [x] (Steve) DevSecOps specific events and bucket - [Discussion](https://github.com/cdfoundation/sig-events/discussions/26)
-
 - [x] (Steve) Environments - [Discussion](https://github.com/cdfoundation/sig-events/discussions/28)
 - [x] (Andrea) Lightweigth vs. heavyweigth events (artifacts, logs) - [Discussion](https://github.com/cdfoundation/sig-events/discussions/47)
 - [x] (Erik) New [CD Bucket events](https://github.com/cdfoundation/sig-events/pull/23)
@@ -53,10 +52,5 @@ Old/Closed
   - [Product Compositions discussion](https://github.com/cdfoundation/sig-events/discussions/35)
   - [Confidence Labels discussion](https://github.com/cdfoundation/sig-events/discussions/37)
   - [Environment Allocation discussion](https://github.com/cdfoundation/sig-events/discussions/38)
-
-
-Action Points:
-
 - [x] (Mauricio) PR to link bucket docs to introduction doc - [Pull Request](https://github.com/cdfoundation/sig-events/pull/32)
-
 - [x] (Andrea) Create issue about removing the bucket from the event type - [Issue](https://github.com/cdfoundation/sig-events/issues/45)
