@@ -1,8 +1,13 @@
 The following discussions are unresolved
 
+- [#15](https://github.com/cdfoundation/sig-events/discussions/15) Generic vs. concrete activity events?
+  - Plenty of comments, seemingly all in favor of having a set of generic activity events
+  - Do we also have concrete activity events? (build, test etc.)
 - [#22](https://github.com/cdfoundation/sig-events/discussions/22) What encapsulates something runnable in a CD pipeline?
   - Plenty of comments, but unclear what would be needed to resolve this
   - [ ] Erik to look into the discussion and try to summarize it
+- [#24](https://github.com/cdfoundation/sig-events/discussions/24) What is an Artifact?
+  - Artifacts vs. compositions vs. components, software vs. hardware.
 - [#26](https://github.com/cdfoundation/sig-events/discussions/26) https://github.com/cdfoundation/sig-events/discussions/26
   - No comments from anyone 
 - [#28](https://github.com/cdfoundation/sig-events/discussions/28) Continuous Deployment Events
@@ -13,10 +18,19 @@ The following discussions are unresolved
 - [#35](https://github.com/cdfoundation/sig-events/discussions/35) [C.Deliv] Product Compositions
 - [#37](https://github.com/cdfoundation/sig-events/discussions/37) [C.Deliv] Confidence Labels
 - [#38](https://github.com/cdfoundation/sig-events/discussions/38) [C.Deliv] Environment allocation
-- [#](https://github.com/cdfoundation/sig-events/discussions/) 
-- [#](https://github.com/cdfoundation/sig-events/discussions/) 
-- [#](https://github.com/cdfoundation/sig-events/discussions/) 
-
+- [#40](https://github.com/cdfoundation/sig-events/discussions/40) How to take decisions in Vocabulary Work-group
+  - Where to document how we take decisions?
+- [#49](https://github.com/cdfoundation/sig-events/discussions/49) Continuous operation bucket / Incident events
+- [#50](https://github.com/cdfoundation/sig-events/discussions/50) Contributions and benefits from SPDX
+- [#56](https://github.com/cdfoundation/sig-events/discussions/56) CloudEvents for container image registry updates?
+  - Good discussion, what actions should be taken from it?
+- [#60](https://github.com/cdfoundation/sig-events/discussions/60) What is the correct/best way to create a Cloudevents extension?
+  - Attributes as top-level attributes vs. under the `data` attribute
+  - Also discussed several times in the Vocabulary work group
+- [#68](https://github.com/cdfoundation/sig-events/discussions/68) Experimental buckets to allow prototyping
+- [#89](https://github.com/cdfoundation/sig-events/discussions/89) Interoperable events (on the example of CD Events and Keptn)
+  - More of an announcement than a discussion, but should have some feedback from someone
+- [#90](https://github.com/cdfoundation/sig-events/discussions/90) Casing/delimiter style for attributes in events
 
 The following actions are ongoing or planned.
 
