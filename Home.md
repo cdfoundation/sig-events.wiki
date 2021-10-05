@@ -4,7 +4,7 @@ Currently the content of this wiki is mainly centered around tracking active wor
 
 Active work:
 
-[[Vocabulary Actions|vocabulary-actions]]
+[Vocabulary Actions & Discussions](https://github.com/cdfoundation/sig-events/wiki/Vocabulary-Actions-&-Discussions)
 
 Links:
 
