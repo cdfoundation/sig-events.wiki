@@ -5,6 +5,7 @@ The following discussions are unresolved
   - [ ] Erik to look into the discussion and try to summarize it
 - [#24](https://github.com/cdfoundation/sig-events/discussions/24) What is an Artifact?
   - Artifacts vs. compositions vs. components, software vs. hardware.
+  - Discussed on 2 Nov, see [#24](https://github.com/cdfoundation/sig-events/discussions/24)
 - [#26](https://github.com/cdfoundation/sig-events/discussions/26) Security events
   - No comments from anyone 
 - [#28](https://github.com/cdfoundation/sig-events/discussions/28) Continuous Deployment Events
