@@ -1,9 +1,5 @@
 The following discussions are unresolved
 
-- [#15](https://github.com/cdfoundation/sig-events/discussions/15) Generic vs. concrete activity events?
-  - Plenty of comments, seemingly all in favor of having a set of generic activity events
-  - Do we also have concrete activity events? (build, test etc.)
-  - [Discussed 5 Oct](https://hackmd.io/2FRGlw9fTMmKN1OQUVvguA#Meeting-5th-October)
 - [#22](https://github.com/cdfoundation/sig-events/discussions/22) What encapsulates something runnable in a CD pipeline?
   - Plenty of comments, but unclear what would be needed to resolve this
   - [ ] Erik to look into the discussion and try to summarize it
@@ -60,6 +56,12 @@ Open:
 
 
 Old/Closed
+
+- [#15](https://github.com/cdfoundation/sig-events/discussions/15) Generic vs. concrete activity events?
+  - Plenty of comments, seemingly all in favor of having a set of generic activity events
+  - Do we also have concrete activity events? (build, test etc.)
+  - [Discussed 5 Oct](https://hackmd.io/2FRGlw9fTMmKN1OQUVvguA#Meeting-5th-October)
+  - [Resolved 2 Nov](https://hackmd.io/2FRGlw9fTMmKN1OQUVvguA#Meeting-2nd-November) (See discussion [#15](https://github.com/cdfoundation/sig-events/discussions/15))
 - [x] Erik: Start a discussion on aligning around a format for keys/attributes under data [#90](https://github.com/cdfoundation/sig-events/discussions/90)
 - [x] Mattias to create GitHub Issues to track missing docs and code duplication in the SDK [#94](https://github.com/cdfoundation/sig-events/issues/94), [#95](https://github.com/cdfoundation/sig-events/issues/95)
 - [x] Erik: Erik to make the current wiki up-to-date before the next SIG
