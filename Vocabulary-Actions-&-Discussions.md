@@ -3,6 +3,7 @@ The following discussions are unresolved
 - [#15](https://github.com/cdfoundation/sig-events/discussions/15) Generic vs. concrete activity events?
   - Plenty of comments, seemingly all in favor of having a set of generic activity events
   - Do we also have concrete activity events? (build, test etc.)
+  - [Discussed 5 Oct](https://hackmd.io/2FRGlw9fTMmKN1OQUVvguA#Meeting-5th-October)
 - [#22](https://github.com/cdfoundation/sig-events/discussions/22) What encapsulates something runnable in a CD pipeline?
   - Plenty of comments, but unclear what would be needed to resolve this
   - [ ] Erik to look into the discussion and try to summarize it
