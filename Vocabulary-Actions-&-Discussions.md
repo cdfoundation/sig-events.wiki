@@ -29,6 +29,7 @@ The following discussions are unresolved
 - [#89](https://github.com/cdfoundation/sig-events/discussions/89) Interoperable events (on the example of CD Events and Keptn)
   - More of an announcement than a discussion, but should have some feedback from someone
 - [#90](https://github.com/cdfoundation/sig-events/discussions/90) Casing/delimiter style for attributes in events
+- [#](https://github.com/cdfoundation/sig-events/discussions/103) How can we generate code for our events?
 
 The following actions are ongoing or planned.
 
