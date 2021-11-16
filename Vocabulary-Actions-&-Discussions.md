@@ -2,7 +2,6 @@ The following discussions are unresolved
 
 - [#22](https://github.com/cdfoundation/sig-events/discussions/22) What encapsulates something runnable in a CD pipeline?
   - Plenty of comments, but unclear what would be needed to resolve this
-  - [ ] Erik to look into the discussion and try to summarize it
 - [#24](https://github.com/cdfoundation/sig-events/discussions/24) What is an Artifact?
   - Artifacts vs. compositions vs. components, software vs. hardware.
   - Discussed on 2 Nov, see [#24](https://github.com/cdfoundation/sig-events/discussions/24)
